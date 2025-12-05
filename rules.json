@@ -1,0 +1,74 @@
+{
+  "rules": [
+    {
+      "ad_id": "FAA-2025-23-53",
+      "source": "FAA Final Rule (Federal Register)",
+      "applicability_rules": {
+        "aircraft_models": [
+          "MD-11",
+          "MD-11F",
+          "MD-10-10F",
+          "MD-10-30F",
+          "DC-10-10",
+          "DC-10-10F",
+          "DC-10-15",
+          "DC-10-30",
+          "DC-10-30F",
+          "KC-10A",
+          "KDC-10",
+          "DC-10-40",
+          "DC-10-40F"
+        ],
+        "msn_constraints": null,
+        "excluded_if_modifications": [],
+        "required_modifications": []
+      },
+      "notes": "Applies to listed MD-11 / MD-10 / DC-10 models; no MSN or mod exclusions."
+    },
+    {
+      "ad_id": "EASA-2025-0254R1",
+      "source": "EASA AD 2025-0254R1",
+      "applicability_rules": {
+        "aircraft_models": [
+          "A320-211",
+          "A320-212",
+          "A320-214",
+          "A320-215",
+          "A320-216",
+          "A320-231",
+          "A320-232",
+          "A320-233",
+          "A321-111",
+          "A321-112",
+          "A321-131"
+        ],
+        "msn_constraints": "all MSN unless excluded by production mods or SB embodiment",
+        "excluded_if_modifications": [
+          {
+            "applies_to": "A320",
+            "type": "mod_production",
+            "id": "24591"
+          },
+          {
+            "applies_to": "A320",
+            "type": "service_bulletin",
+            "sb": "A320-57-1089",
+            "rev": "04"
+          },
+          {
+            "applies_to": "A321",
+            "type": "mod_production",
+            "id": "24977"
+          }
+        ],
+        "required_modifications": [],
+        "groups": {
+          "Group1": "A321 not in Group2",
+          "Group2": "A321 MSN 364 or MSN 385",
+          "Group3": "A320 without SB 1089 embodied before effective date",
+          "Group4": "A320 with SB 1089 embodied before effective date"
+        }
+      }
+    }
+  ]
+}
